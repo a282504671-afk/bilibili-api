@@ -1,0 +1,6 @@
+{
+    "private":  true,
+    "description":  "bilibili dedicated parser API built on the bili-parse-v2 foundation",
+    "name":  "bilibili-api",
+    "version":  "1.0.0"
+}
